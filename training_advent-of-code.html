@@ -1,47 +1,392 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Advent of Code | Arsenal of Engineering</title>
-    <link rel="icon" type="image/png" href="assets/images/icons/Icon.png">
-    <link rel="stylesheet" href="assets/styles/style.css">
-  </head>
-  <body>
-    <header>
-      <a class="header-home" href="index.html">
-        <img src="assets/images/logo/Logo.png" alt="">
-        <div class="header-text">
-          <h1>Arsenal of Engineering</h1>
-          <p>Developer resources for FRC Team 6223</p>
-        </div>
-      </a>
-      <nav class="header-links" aria-label="Team website and social media">
-        <p>Looking for our main website? <a href="https://www.arsenalofengineering.org/">Go here</a></p>
-        <div class="social-links">
-          <a class="social-icon facebook" href="https://www.facebook.com/p/FRC-Team-6223-Menomonee-Falls-High-School-Robotics-61572695653583/" aria-label="Facebook">f</a>
-          <a class="social-icon" href="https://www.instagram.com/mfhs.robotics" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
-          <a class="social-icon x-icon" href="https://x.com/falls_robotics" aria-label="X">X</a>
-        </div>
-      </nav>
-    </header>
-    <main>
-      <h2>Advent of Code</h2>
-      <article class="page-content">
-        <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-          Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure 
-          dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-        </p>
-        <p>
-          Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis 
-          unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore 
-          veritatis et quasi architecto beatae vitae dicta sunt explicabo.
-        </p>
-      </article>
-    </main>
-    <footer>
-      <p>&copy; 2026 FRC Team 6223 | Arsenal of Engineering</p>
-    </footer>
-  </body>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advent of Code | Arsenal of Engineering</title>
+  <link rel="icon" type="image/png" href="assets/images/icons/Icon.png">
+  <link rel="stylesheet" href="assets/styles/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+</head>
+
+<body>
+  <header>
+    <a class="header-home" href="index.html">
+      <img src="assets/images/logo/Logo.png" alt="">
+      <div class="header-text">
+        <h1>Arsenal of Engineering</h1>
+        <p>Developer resources for FRC Team 6223</p>
+      </div>
+    </a>
+    <nav class="header-links" aria-label="Team website and social media">
+      <p>Looking for our main website? <a href="https://www.arsenalofengineering.org/">Go here</a></p>
+      <div class="social-links">
+        <a class="social-icon facebook"
+          href="https://www.facebook.com/p/FRC-Team-6223-Menomonee-Falls-High-School-Robotics-61572695653583/"
+          aria-label="Facebook">f</a>
+        <a class="social-icon" href="https://www.instagram.com/mfhs.robotics" aria-label="Instagram"><svg
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg></a>
+        <a class="social-icon x-icon" href="https://x.com/falls_robotics" aria-label="X">X</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <h2>Advent of Code</h2>
+    <article class="page-content">
+      <h3>Learning Java via Advent of Code 2022</h3>
+      <h4>Overview</h4>
+      <p>
+        In Robotics, we use Java as our programming language, which is offered at MFHS in the junior and senior
+        year. We need a way to get all grade levels up to speed for Robotics, so this guide describes how to sign
+        up for an annual coding event that occurs every December for hands-on practice.
+      </p>
+
+      <h4>What is Advent of Code?</h4>
+      <p>
+        Advent of Code is an Advent calendar of small programming puzzles for a variety of skill sets and skill
+        levels that can be solved in any programming language you like. See
+        <a href="https://adventofcode.com/2022/about" target="_blank">the Advent of Code About page</a>.
+        This is ideal timing for Robotics: we can practice in December, then focus on our robot after launch in
+        January.
+      </p>
+
+      <h4>What programming environment do I need?</h4>
+      <p>
+        For Robotics, we install special software on a PC to communicate with the robot. For Advent of Code, we
+        can use an online environment that requires no installs and is available from a PC, Chromebook, or phone.
+        See <a href="https://arsenal-of-engineering.github.io/setup_java-editors.html" target="_blank">the setup guide
+          for Java editors</a>.
+      </p>
+
+      <h3>Step 1: Sign up for Advent of Code</h3>
+      <ol>
+        <li>Go to <a href="https://adventofcode.com/" target="_blank">adventofcode.com</a>.</li>
+        <li>Click <b>Log In</b> on the top toolbar.</li>
+        <li>
+          Choose an existing authentication service. GitHub is recommended for future professional coders, but
+          Google, Twitter, and Reddit are also available.
+        </li>
+      </ol>
+
+      <h3>Step 2: Learn about Advent of Code</h3>
+      <ol>
+        <li>
+          Puzzles appear day by day. For now, open <b>Events</b> in the top toolbar, select a previous year, and
+          click 2015.
+        </li>
+        <li>
+          Each year has 25 days and two puzzles per day. The puzzles form a text (ASCII) picture as days unlock.
+          Your goal is to submit answers and earn all 50 stars, although the late puzzles are often college-level.
+          Click Day 1.
+        </li>
+        <li>
+          Only the first puzzle is unlocked when you begin a day. Read the puzzle, write code, and run it with the
+          puzzle input unique to your account. Submit the answer to unlock the second puzzle. You will use the same
+          input but manipulate it differently.
+        </li>
+        <li>
+          Test every problem with the sample input before running your custom input. For example, for 2015 Day 1 Problem
+          1, verify that <code>(())</code> gives
+          floor 0 and <code>((((</code> gives floor 3. Test cases ensure your code is working as expected. If it does
+          not work on your
+          unique output, the puzzle creators likely added additional constraints or edge cases not covered by the sample
+          input.
+        </li>
+        <li>
+          Click <b>Leaderboard</b> and then <b>Private Leaderboard</b>. Enter the team's private leaderboard code (ask a
+          Code Mentor for the code)
+          and click <b>Join</b>.
+        </li>
+      </ol>
+
+      <h3>Step 3: Set up your online coding environment</h3>
+      <ol>
+        <li>Open the online Java editor you will use for training.</li>
+        <li>Sign up for an account if the editor requires one.</li>
+        <li>
+          Create a dedicated account or authenticate through Google, GitHub, Facebook, or Apple. GitHub is
+          recommended for coding sites.
+        </li>
+        <li>
+          Start a new project. Select Java as the language or template (not JavaFX or Java Swing), and give the
+          project a name such as <code>AoC2022</code>. <b>NOTE: </b>The rest of this guide uses the puzzle from 2022,
+          day 1 as an example.
+        </li>
+        <li>
+          Run the basic Java program. It should print <code>Hello world!</code> or something similar.
+        </li>
+        <li>
+          Save or share the project as needed so you can return to it and discuss it with teammates.
+
+        </li>
+      </ol>
+
+      <h3>Step 4: Learn Java as you go</h3>
+      <p>
+        You do not need to know all of Java before starting. Write code until the syntax becomes natural and you
+        can focus on the puzzle. For syntax help, search Google with “Java” first, such as
+        “java loop through an array”, and adapt working examples.
+      </p>
+
+      <h3>Happy coding!</h3>
+      <ul>
+        <li>If a friend, sibling, or parent codes, invite them to your private leaderboard.</li>
+        <li>
+          If you are comfortable in another language such as Python, solve the puzzle there first and then adapt
+          it to Java. This requires more work but may help you learn the approach.
+        </li>
+      </ul>
+
+      <h3>Implementing Day 1: organization</h3>
+      <p>
+        Organize code into functions, classes, and files as the project grows. Since we could implement 50
+        problems (25 days with two problems each), it is useful to organize the code from the start.
+      </p>
+
+      <h4>File structure</h4>
+      <ul>
+        <li><code>Main.java</code> - entry point that calls the solver for each day</li>
+        <li><code>01_test.txt</code> - sample input used to test the code</li>
+        <li><code>01_data.txt</code> - unique input for your account used to submit an answer</li>
+        <li><code>Day01.java</code> - code that solves the Day 1 problems</li>
+      </ul>
+      <p>Create the last three files for each day, using the same naming pattern (for example,
+        <code>02_test.txt</code>, <code>02_data.txt</code>, and <code>Day02.java</code>).
+      </p>
+
+      <h4>Initial code</h4>
+      <p>Your initial <code>Main.java</code> will look like this:</p>
+      <pre><code class="language-java">public class Main {
+  public static void main(String[] args) {
+    System.out.println("Hello world!");
+  }
+}</code></pre>
+      <p>
+        Update <code>Main.java</code> so it loads a data file and calls a solver. This version is also available
+        below for you to copy into your project.
+      </p>
+      <pre><code class="language-java">// Advent of Code 2022
+// https://adventofcode.com/2022
+
+import java.nio.file.*;
+import java.util.*;
+
+public class Main {
+  public static void main(String[] args) throws java.io.IOException {
+    List&lt;String&gt; d1 = Files.readAllLines(Paths.get("01_test.txt"));
+    System.out.println("01.1: " + Day01.p1(d1));
+    System.out.println("01.2: " + Day01.p2(d1));
+  }
+}</code></pre>
+      <p>
+        Running this code before the supporting files exist will produce an error. <code>Paths.get()</code> locates
+        the file, and <code>Files.readAllLines()</code> reads every line into a list of strings. The main purpose
+        is to load the day's input and pass it to <code>Day01.p1()</code> and <code>Day01.p2()</code>.
+      </p>
+
+      <h4>Create the data files</h4>
+      <p>
+        Add a new text file to the project. Create <code>01_test.txt</code> with the value
+        <code>1</code>, and create <code>01_data.txt</code> with the value <code>8</code>.
+      </p>
+
+      <h4>Create the daily problem solver</h4>
+      <p>Create a file named <code>Day01.java</code> that returns sample values:</p>
+      <pre><code class="language-java">import java.util.List;
+
+public class Day01 {
+  public static double p1(List&lt;String&gt; input) {
+    return Float.parseFloat(input.get(0));
+  }
+
+  public static double p2(List&lt;String&gt; input) {
+    return 855;
+  }
+}</code></pre>
+      <p>Running the program with <code>01_test.txt</code> should produce:</p>
+      <pre><code class="language-text">01.1: 1.0
+01.2: 855.0</code></pre>
+      <p>
+        The first function reads the first line and converts it to a number with
+        <code>Float.parseFloat()</code>. The second function is hard-coded to 855 as scaffolding. Scaffolding lets
+        you verify the project structure before implementing the actual solution.
+      </p>
+
+      <h3>Implement Day 1, problem 1</h3>
+      <h4>Read the problem</h4>
+      <p>
+        Take a moment to read
+        <a href="https://adventofcode.com/2022/day/1" target="_blank">Advent of Code 2022 Day 1</a>.
+        Every puzzle includes a story, test input, explanation, known test output, and your unique puzzle input.
+        The test input is small enough to solve by hand, while your puzzle input is usually too large for manual
+        work.
+      </p>
+
+      <h4>Update your test data</h4>
+      <p>
+        Copy the test data into the <code>01_test.txt</code> file. Sometimes they have a few data examples. If so, take
+        the most complex one that they list a clear answer for.
+
+      </p>
+
+      <h4>Design the algorithm</h4>
+      <p>
+        For Day 1, sum each group of numbers and find the largest total. Each number is a line in a text file.
+        <code>Files.readAllLines()</code> stores each line in a list.
+      </p>
+
+      <h4>Creating a loop</h4>
+      <p>
+        Search for “java loop through list of strings”. Common options include a for loop with an index, a for-each
+        loop with a variable, or an iterator. The for-each loop is usually the clearest option:
+      </p>
+      <pre><code class="language-java">for (String line : input) {
+  // Process line
+}</code></pre>
+      <p>Update <code>p1</code> to print every input line:</p>
+      <pre><code class="language-java">public static double p1(List&lt;String&gt; input) {
+  for (String line : input) {
+    System.out.println(line);
+  }
+  return Float.parseFloat(input.get(0));
+}</code></pre>
+
+      <h4>Converting strings to numbers</h4>
+      <p>
+        The input lines are strings. Search for “java string to int” to find
+        <code>Integer.parseInt()</code>. Update the loop to convert each non-empty line:
+      </p>
+      <pre><code class="language-java">public static double p1(List&lt;String&gt; input) {
+  for (String line : input) {
+    if (!line.isEmpty()) {
+      int i = Integer.parseInt(line);
+      System.out.println(i);
+    }
+  }
+  return Float.parseFloat(input.get(0));
+}</code></pre>
+      <p>
+        A blank line produces <code>NumberFormatException</code> if passed to <code>parseInt()</code>. The
+        <code>!</code> operator means “not”, so <code>!line.isEmpty()</code> processes lines that contain values.
+      </p>
+
+      <h4>Summing the groups</h4>
+      <p>
+        Keep a temporary sum while scanning one elf. When a blank line appears, finish that elf and reset the
+        temporary sum. Also handle the end of the file.
+      </p>
+      <pre><code class="language-java">public static double p1(List&lt;String&gt; input) {
+  int elf = 0;
+  for (String line : input) {
+    if (!line.isEmpty()) {
+      elf += Integer.parseInt(line);
+    } else {
+      System.out.println(elf);
+      elf = 0;
+    }
+  }
+  System.out.println(elf);
+  return Float.parseFloat(input.get(0));
+}</code></pre>
+
+      <h4>Finding the maximum</h4>
+      <p>
+        At every elf boundary, compare the elf's sum with the current maximum. Return the maximum as an integer.
+      </p>
+      <pre><code class="language-java">public static int p1(List&lt;String&gt; input) {
+  int elf = 0;
+  int max = 0;
+  for (String line : input) {
+    if (!line.isEmpty()) {
+      elf += Integer.parseInt(line);
+    } else {
+      if (elf &gt; max) {
+        max = elf;
+      }
+      elf = 0;
+    }
+  }
+  if (elf &gt; max) {
+    max = elf;
+  }
+  return max;
+}</code></pre>
+      <p>
+        Running the test input should print <code>01.1: 24000</code>. That matches the example in the problem.
+      </p>
+      <h4>An alternate solution</h4>
+      <p>
+        You will find that there are many different ways to solve a problem in code. Compare this solution to the one
+        above.
+        This one creates a list of all elf sums and then finds the maximum, rather than keeping a running maximum.
+        <i>Hint: this might be useful in part 2</i>
+      </p>
+      <pre><code class="language-java">public static double p1(List&lt;String&gt; input) {
+  List<Integer> sums = new ArrayList<>();
+  int tmp = 0;
+
+  for (String line : input) {
+      if (line.isEmpty()) {
+          sums.add(tmp);
+          tmp = 0;
+      } else {
+          tmp += Integer.parseInt(line);
+      }
+  }
+  if (tmp > 0) {
+      sums.add(tmp);
+  }
+
+  return sums.isEmpty() ? 0 : Collections.max(sums);
+}</code></pre>
+      <h4>EARN YOUR FIRST STAR!</h4>
+      <p>OK, now it is time to run it with your peronal input.</p>
+      <ol>
+        <li>Change the file name in <code>Main.java</code> from <code>01_test.txt</code> to <code>01_data.txt</code>.
+        </li>
+        <li>Make sure you copied your personal data into <code>01_data.txt</code>.</li>
+        <li>Run the program.</li>
+        <li>Enter the result into the Advent of Code answer box.</li>
+        <li>You should earn your first star.</li>
+      </ol>
+
+      <h4>Check the private leaderboard</h4>
+      <p>
+        Open <b>Leaderboard</b>, select <b>Private Leaderboard</b>, and click <b>View</b> for the team. Your first
+        star should appear beside your name. Solving the second problem turns it gold.
+      </p>
+
+      <h3>Implement Day 1, problem 2</h3>
+      <p>Follow the same process:</p>
+      <ol>
+        <li>Read the problem.</li>
+        <li>Design an algorithm.</li>
+        <li>Write code and search for help when needed.</li>
+        <li>Verify the test output.</li>
+        <li>Run with your unique input and submit the answer.</li>
+      </ol>
+      <p>Hints:</p>
+      <ul>
+        <li>Store the scores of all elves in a list.</li>
+        <li>Sort the list to find the top three elves.</li>
+      </ul>
+
+      <h3>What's next</h3>
+      <p>Continue working on 2022 problems or switch to the current year to race to solve them as quickly as possible.
+      </p>
+      <p>Good luck and happy coding!</p>
+    </article>
+  </main>
+  <footer>
+    <p>&copy; 2026 FRC Team 6223 | Arsenal of Engineering</p>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+  <script>hljs.highlightAll();</script>
+</body>
+
 </html>
